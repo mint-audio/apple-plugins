@@ -3,22 +3,22 @@
 export const plugins = [
   {
     id: "free-books", name: "Free books", picture: "discover", for: "books",
-    short: "Classics and more that everybody may copy, ready to read.",
-    text: "Tens of thousands of books are in the public domain. This brings their shelves into Discover, and into the search beside your own.",
+    short: "More than 70,000 books that belong to everybody.",
+    text: "The whole of Project Gutenberg, and the newest books of Standard Ebooks, on shelves in Discover and in the search beside your own.",
     gets: [
-      ["Shelves to walk along", "New ones, popular ones, and by what they are about."],
-      ["One tap and it is yours", "Apple fetches the book once and keeps it like any other, for everybody in your library."],
-      ["It says where it is from", "With the license, at the very bottom of the book’s page."],
+      ["Shelves to walk along", "Classics, crime, adventure, poetry, books for children, and what is new."],
+      ["In the languages you read", "English at first. Set others, or all of them."],
+      ["Each keeps its source and license", "You find both at the very bottom of the book’s page."],
     ],
   },
   {
     id: "free-audiobooks", name: "Free audiobooks", picture: "listen", for: "audiobooks sound",
     short: "Books read aloud by volunteers, chapter by chapter.",
-    text: "Volunteers have read thousands of books and given the recordings to everybody. Find one, and it plays with chapters, speed and a sleep timer.",
+    text: "The volunteers of LibriVox have read more than 20,000 books and given the recordings to everybody. Find one, and it plays with chapters, speed and a sleep timer.",
     gets: [
       ["With every chapter", "In order and with its name, so you find your way back."],
       ["Next to the text", "If you have the book as text too, both become one entry."],
-      ["Whoever reads is named", "So you can look for more by a voice you like."],
+      ["Small files or better sound", "You choose in its settings, and the languages too."],
     ],
   },
   {

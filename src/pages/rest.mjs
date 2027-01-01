@@ -16,7 +16,7 @@ export const credits = gate => page({
   up: "../", at: "credits/", field: "#17363f", gate, title: "Credits", about: "Where everything on this site comes from: the books, the recording, the drawings and the fonts.",
   body: `<main id="main" class="wrap text-page"><h1>Credits</h1><p class="lead">Apple is part of Apothecary. It has nothing to do with Apple Inc.</p>
 <dl class="credits">${sources.map(({ what, parts }) => `<div><dt>${esc(what)}</dt>${parts.map(part => `<dd>${[part].flat().map(piece => typeof piece === "string" ? esc(piece) : link(piece)).join("")}</dd>`).join("")}</div>`).join("")}
-<div><dt>The books on the shelves</dt><dd>All of them are in the public domain. Their covers and spines were drawn for this site, and each is as thick as the book is long.</dd><dd class="many">${[...books].sort((a, b) => a.title.localeCompare(b.title)).map(b => `<span>${esc(b.title)}, ${esc(b.by)}${b.year ? `, ${b.year}` : ""}</span>`).join("")}</dd></div></dl></main>`,
+<div><dt>The books on the shelves</dt><dd>All of them are in the public domain. Their covers and spines were drawn for this site, and each is about as thick as the book is long.</dd><dd class="many">${[...books].sort((a, b) => a.title.localeCompare(b.title)).map(b => `<span>${esc(b.title)}, ${esc(b.by)}${b.year ? `, ${b.year}` : ""}</span>`).join("")}</dd></div></dl></main>`,
 });
 export const lost = gate => page({
   up: new URL(ADDRESS).pathname, at: "404.html", field: "#17363f", gate, hidden: true, title: "Not on this shelf", about: "There is no page here.",

@@ -1,5 +1,6 @@
-// The books on the shelves: all in the public domain, each as thick as it is long.
-// `words` are thousands, `last` is a last name of more than one word, `look` is how its spine is made, `tall` is how high it stands (0 to 1).
+// The books on the shelves: all in the public domain, also where that takes 70 years after the author's death,
+// and each about as thick as it is long.
+// `words` are thousands, `look` is how its spine is made, `tall` is how high it stands (0 to 1).
 import { esc } from "./html.mjs";
 
 export const books = [
@@ -19,10 +20,10 @@ export const books = [
   { title: "Persuasion", by: "Jane Austen", year: 1817, words: 83, tall: .76, look: "bands", back: "#8fc6b4", ink: "#0c2b22" },
   { title: "The Hound of the Baskervilles", by: "Arthur Conan Doyle", year: 1902, words: 59, tall: .9, look: "label", back: "#4a5a1f", ink: "#fff", tag: "#f2e9c8", tagInk: "#333f12" },
   { title: "The Yellow Wallpaper", by: "Charlotte Perkins Gilman", year: 1892, words: 6, tall: .72, look: "plain", back: "#ffd53e", ink: "#2b2102" },
-  { title: "The Souls of Black Folk", by: "W. E. B. Du Bois", last: "Du Bois", year: 1903, words: 71, tall: .84, look: "split", back: "#2b2b33", ink: "#fff", tag: "#8a3ffc", tagInk: "#fff" },
+  { title: "My Bondage and My Freedom", by: "Frederick Douglass", year: 1855, words: 130, tall: .84, look: "split", back: "#2b2b33", ink: "#fff", tag: "#8a3ffc", tagInk: "#fff" },
   { title: "The Count of Monte Cristo", by: "Alexandre Dumas", year: 1844, words: 464, tall: .94, look: "bands", back: "#1d57c9", ink: "#fff4d1" },
   { title: "The Wonderful Wizard of Oz", by: "L. Frank Baum", year: 1900, words: 39, tall: .82, look: "plain", back: "#2fa86b", ink: "#04220f" },
-  { title: "A Room with a View", by: "E. M. Forster", year: 1908, words: 67, tall: .74, look: "label", back: "#f08f6a", ink: "#2b0f05", tag: "#fff5ee", tagInk: "#7a2e12" },
+  { title: "The Awakening", by: "Kate Chopin", year: 1899, words: 50, tall: .74, look: "label", back: "#f08f6a", ink: "#2b0f05", tag: "#fff5ee", tagInk: "#7a2e12" },
   { title: "Walden", by: "Henry David Thoreau", year: 1854, words: 114, tall: .8, look: "block", back: "#e9e2d0", ink: "#1f2a1a", tag: "#4e8b46" },
   { title: "Gitanjali", by: "Rabindranath Tagore", year: 1912, words: 17, tall: .68, look: "plain", back: "#d8467e", ink: "#fff" },
   { title: "Pride and Prejudice", by: "Jane Austen", year: 1813, words: 122, tall: .88, look: "split", back: "#f2b8c6", ink: "#47101f", tag: "#47101f", tagInk: "#ffe3ea" },
@@ -37,8 +38,8 @@ function spine(b, css = "") {
   const size = Math.min(26, Math.max(13, wide * .5)), small = Math.min(14, size * .8);
   const title = b.title.length * size * .53;
   // The whole name if there is room, or the last one, as on real spines.
-  const by = [b.by, b.last ?? b.by.split(" ").at(-1)].find(name => split ? name.length * small * .56 < all * .3 - 24 : title + name.length * small * .56 + 16 < high) ?? "";
-  const fit = Math.min(size, high / b.title.length / .53);
+  const by = [b.by, b.by.split(" ").at(-1)].find(name => split ? name.length * small * .56 < all * .3 - 24 : title + name.length * small * .56 + 16 < high) ?? "";
+  const fit = Math.min(size, high / b.title.length / .57);
   const more = `${b.tag ? `;--g:${b.tag}` : ""}${b.tagInk ? `;--j:${b.tagInk}` : ""}`;
   return `<span class="spine ${b.look}${css}" style="--w:${wide};--t:${Math.round(b.tall * 400)};--f:${fit.toFixed(1)};--s:${small.toFixed(1)};--b:${b.back};--i:${b.ink}${more}"><b>${esc(b.title)}</b>${by ? `<i>${esc(by)}</i>` : ""}</span>`;
 }
