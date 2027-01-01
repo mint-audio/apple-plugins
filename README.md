@@ -52,7 +52,7 @@ What is in `dist/` is the whole site. Put it on the branch `gh-pages`, as it is,
 echo '{"password":"…","address":"https://…","key":"…"}' | node gate.mjs developers.json
 ```
 
-The password is never on the site, and has to have 20 characters or more.
+The key is the one in that source's `apple-source.json`; the page shows it in the short form that Apple shows. The password is never on the site, and has to have 20 characters or more.
 
 ## Check it
 

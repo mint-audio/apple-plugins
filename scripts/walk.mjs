@@ -11,7 +11,7 @@ import { signed } from "./signed.mjs";
 
 const folder = mkdtempSync(join(process.env.APPLE_SITE_TMP ?? tmpdir(), "apple-walk-")), password = "a long password for walking";
 signed(join(folder, "signed"));
-execFileSync(process.execPath, [join(root, "gate.mjs"), join(folder, "gate.json")], { input: JSON.stringify({ password, address: "https://plugins.example.org/x/", key: "0000 1111" }) });
+execFileSync(process.execPath, [join(root, "gate.mjs"), join(folder, "gate.json")], { input: JSON.stringify({ password, address: "https://plugins.example.org/x/", key: "0000 1111 2222 3333 4444 5555 6666 7777" }) });
 execFileSync(process.execPath, [join(root, "build.mjs"), join(folder, "signed"), join(folder, "dist"), join(folder, "gate.json")]);
 const site = await serve(join(folder, "dist")), browser = await launch(), trouble = [];
 const visit = async (at, options) => {

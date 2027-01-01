@@ -4,6 +4,7 @@ import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { createHash, createPublicKey, verify } from "node:crypto";
 import { dirname, join, resolve } from "node:path";
 import { ADDRESS, OPEN, root } from "./src/site.mjs";
+import { shown } from "./src/key.mjs";
 import { pictures } from "./src/pictures.mjs";
 import { plugins } from "./src/plugins.mjs";
 import { start } from "./src/pages/start.mjs";
@@ -21,8 +22,7 @@ if (list.format !== 1) throw new Error(`${LIST} has format ${list.format}, and t
 const raw = Buffer.from(list.key, "base64"), der = Buffer.concat([Buffer.from("302a300506032b6570032100", "hex"), raw]);
 const signature = Buffer.from((await readFile(join(signed, `${LIST}.sig`), "utf8")).replace(/\s/g, ""), "base64");
 if (!verify(null, bytes, createPublicKey({ key: der, format: "der", type: "spki" }), signature)) throw new Error(`The signature doesn't belong to ${LIST}. Run apple source build again`);
-/** What people compare: the first half of the key's SHA-256, as Apple shows it. */
-const key = sha(raw).slice(0, 32).match(/.{4}/g).join(" ");
+const key = shown(list.key);
 
 // The page for developers is only there while there is something locked to show: see gate.mjs.
 const gate = await readFile(locked ?? join(root, "developers.json"), "utf8").then(JSON.parse, error => { if (error.code === "ENOENT") return null; throw error; });

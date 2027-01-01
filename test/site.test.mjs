@@ -7,6 +7,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { OPEN, root } from "../src/site.mjs";
 import { plugins } from "../src/plugins.mjs";
+import { shown } from "../src/key.mjs";
 import { sentences } from "../src/sentences.mjs";
 import { size } from "../src/pictures.mjs";
 import { heard, here, parts } from "../src/passage.mjs";
@@ -99,6 +100,13 @@ test("the password opens the page for developers, and is nowhere on the site", a
   assert.ok(!readFileSync(join(out, "sitemap.xml"), "utf8").includes("developers"));
   const weak = spawnSync(process.execPath, [join(root, "gate.mjs"), join(folder, "weak.json")], { input: JSON.stringify({ password: "short", address: ADDRESS, key: KEY }), encoding: "utf8" });
   assert.match(weak.stderr, /20 characters/);
+});
+
+test("a key is shown as Apple shows it", () => {
+  // The form of SHA-256 over 32 zero bytes, as `fingerprint` in Apple's services/source-rs gives it.
+  assert.equal(shown(Buffer.alloc(32).toString("base64")), "6668 7aad f862 bd77 6c8f c18b 8e9f 8e20");
+  assert.equal(shown(KEY), KEY);
+  assert.throws(() => shown("0000 1111"), /eight groups of four/);
 });
 
 test("while Apple is private, nothing leads to its repository", { skip: OPEN }, () => {
