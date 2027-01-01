@@ -22,13 +22,13 @@ export const plugins = [
     ],
   },
   {
-    id: "free-comics", name: "Free comics", picture: "manga", for: "comics manga",
-    short: "Comics that are free to share, from the old days and from today.",
-    text: "Some artists let everybody copy their comics, and the oldest ones belong to all of us by now. Here they are, page by page.",
+    id: "free-comics", name: "Free comics and manga", picture: "manga", for: "comics manga japanese pepper carrot black jack little nemo hokusai",
+    short: "Pepper&Carrot, Give My Regards to Black Jack, Little Nemo, and Hokusai’s sketches.",
+    text: "Comics that everybody may read and pass on: a young witch and her cat, a young doctor in thirteen volumes of manga, Little Nemo’s dreams, and what Hokusai saw.",
     gets: [
-      ["Made for the reader", "Single pages, double pages or one long strip, just like your own."],
-      ["Series in order", "With the next one waiting at the end."],
-      ["Credit where it is due", "Each says who drew it, and under which license."],
+      ["Manga, from right to left", "Shuho Sato gave Give My Regards to Black Jack free in 2012. All thirteen volumes are here, in English and in Japanese."],
+      ["In your language", "Pepper&Carrot has been translated into many. What hasn’t comes in English."],
+      ["Credit where it is due", "Each comes from where its makers or keepers offer it, and says who drew it and under which license."],
     ],
   },
   {

@@ -47,7 +47,7 @@ const along = () => `<section class="along"><div class="wrap two"><div class="sa
 <div class="phones">${row(["Persuasion", "The Time Machine"])}${picture("", "phone-home", "Apple’s home page on a phone", { css: "phone" })}${row(["Alice’s Adventures in Wonderland"])}${picture("", "phone-reader", "A page of a book on a phone", { css: "phone" })}${row(["Dracula"])}${picture("", "phone-listen", "An audiobook on a phone", { css: "phone" })}${row(["/The Yellow Wallpaper"])}</div></div></section>`;
 
 const more = () => `<section class="more"><div class="wrap"><div class="say"><h2>Plugins bring the rest</h2><p>A new Apple has only your own books in it, and works without a single plugin. Each one you add can do one thing more: bring books, explain words, or change how it all looks.</p></div></div>
-<div class="front-row"><ul>${plugins.map(p => `<li><a href="plugins/${p.id}/"><span class="object">${jacket(p.id, p.name)}</span><b>${p.name}</b><span>${p.short}</span></a></li>`).join("")}</ul></div><div class="wrap"><a class="btn quiet" href="plugins/">All plugins</a></div></section>`;
+<div class="front-row"><ul>${plugins.map(p => `<li><a href="plugins/${p.id}/"><span class="object">${jacket(p.id, p.name)}</span><b>${esc(p.name)}</b><span>${esc(p.short)}</span></a></li>`).join("")}</ul></div><div class="wrap"><a class="btn quiet" href="plugins/">All plugins</a></div></section>`;
 
 const facts = [
   ["Your files stay as they are", "Apple reads your folders and never writes in them. What it knows about your books is kept in a file of its own."],
