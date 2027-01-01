@@ -3,7 +3,7 @@
   "name": "Apple",
   "description": "Plugins made by the people who make Apple.",
   "key": "oOpP1pyHidoDGpmZeW4Ge1y6SLkF3sKTzVWQvQoJgTk=",
-  "serial": 1798788088,
+  "serial": 1798792336,
   "plugins": [
     {
       "id": "book-details",
@@ -266,6 +266,87 @@
               "file": "reading-year/reading-year-1.0.0-linux-x86_64.appleplugin",
               "bytes": 334036,
               "sha256": "7962cb428918b9fb535a1640a3a7892e7a24ba53e5a7b66cc6b99f0ea41f95dc"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "orchard",
+      "name": "Orchard",
+      "description": "Every book you finish grows into a tree. Each day on which you read waters your trees, and what you highlight hangs on them as apples. Orchard is also the example for those who write plugins: it uses everything a plugin for Apple can do.",
+      "maker": "Apple",
+      "icon": "orchard/icon.svg",
+      "does": [
+        "catalog",
+        "details",
+        "page",
+        "frame",
+        "action",
+        "theme",
+        "import",
+        "convert",
+        "schedule",
+        "link"
+      ],
+      "on": [
+        "book",
+        "selection"
+      ],
+      "opens": [
+        "orchard"
+      ],
+      "knows": [
+        "names",
+        "library",
+        "marks"
+      ],
+      "may": [
+        "files",
+        "collections",
+        "notices"
+      ],
+      "link": {
+        "version": 1,
+        "hears": [
+          "book.finished",
+          "mark.made",
+          "goal.reached"
+        ],
+        "acts": [
+          "book.want"
+        ]
+      },
+      "says": [
+        "Brings books from elsewhere into Discover and into the search.",
+        "Describes and covers the books that are here. It gets their titles, authors and numbers for that.",
+        "Adds pages to Apple. It learns who opens one.",
+        "Adds pages that it draws itself. They are sealed off from your account, but not from the internet. It learns who opens one.",
+        "Adds colors and faces for Apple and its readers.",
+        "Brings your shelves and lists from elsewhere, out of what you give it.",
+        "Works at set times, also when nobody uses Apple.",
+        "Adds entries to the menus of books, and then learns which one it was.",
+        "Adds entries to the menu of selected text, and then sees that text.",
+        "Opens files that Apple can't (orchard). It gets the whole file for that.",
+        "Sees your name.",
+        "Sees which books you have read and are reading, and on which days you read.",
+        "Sees what you highlight and your notes.",
+        "Can read every book that you see, while one of its own pages is open.",
+        "Can make collections for you, and change those that it made.",
+        "Can send you notices.",
+        "Hears when: somebody finished a book, somebody highlighted something, with the text and their note, somebody read as long as they wanted to in a day. With names and email addresses.",
+        "Can: put a book on Want to read, also in the name of members and with their rights.",
+        "Names no address on the internet that it connects to."
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-x86_64": {
+              "file": "orchard/orchard-1.0.0-linux-x86_64.appleplugin",
+              "bytes": 1912880,
+              "sha256": "ea135409dc7f91fdbd618cb766e666c37656da295a129afde089a6552f9f74d1"
             }
           }
         }
