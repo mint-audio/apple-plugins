@@ -81,4 +81,14 @@ export const plugins = [
       ["Nothing goes back", "It reads the file, and changes nothing at the other end."],
     ],
   },
+  {
+    id: "orchard", name: "Orchard", scene: "orchard", for: "trees garden apples highlights seasons weather game example developers",
+    short: "Every book you finish grows into a tree, and what you highlight hangs on it as apples.",
+    text: "Finish a book, and its tree is planted. Every day on which you read waters your trees, until they are in bloom in the colors of their covers. Outside it rains now and then, and the seasons change.",
+    gets: [
+      ["No two trees are alike", "Each grows from its book: its shape, its colors, and a thicker trunk if the book is a heavy one. Tap it, and it leads you back to the book."],
+      ["A few things to find", "Plant a sentence, carve words into a tree, shake down an apple, or gather the books in bloom in a collection."],
+      ["For those who write plugins", "It uses everything that a plugin for Apple can do, with a list that ticks itself when a part has really worked."],
+    ],
+  },
 ];
