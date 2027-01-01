@@ -52,23 +52,23 @@ export const plugins = [
     ],
   },
   {
-    id: "reading-year", name: "Your reading year", scene: "year", for: "statistics calendar",
-    short: "Every day you read, and every book you finished, on one page.",
-    text: "A page of your own that fills up as you read: the days, the books you finished, and how long you were at it.",
+    id: "reading-year", name: "Your reading year", scene: "year", for: "statistics calendar shelf hours days",
+    short: "Your days, your hours, and every book you finished as a spine on a shelf.",
+    text: "A page of your own that fills up as you read: the days, the hours, and a spine for every book you finished. It always shows the last twelve months.",
     gets: [
-      ["A card on Home", "With the year so far. It opens the whole page."],
+      ["A card on Home", "It says how many books you finished, and how many days in a row you have read. It opens the whole page."],
       ["For your eyes only", "Everybody sees their own year and no one else’s."],
       ["It stays at home", "All of it is counted on your server."],
     ],
   },
   {
-    id: "paper-and-ink", name: "Paper and ink", scene: "papers", for: "themes colors night",
-    short: "More papers for the readers, and more colors for Apple.",
-    text: "Some like it warm, some like it dark, and some want it as plain as a typewritten page. Everybody picks their own.",
+    id: "paper-and-ink", name: "Paper and ink", scene: "papers", for: "themes colors night dark letterpress typewriter",
+    short: "Six more looks for Apple and its readers: three by day, three by night.",
+    text: "Some like it warm, some like it dark, and some want it as plain as a typewritten page. Here are six more looks, and everybody picks their own.",
     gets: [
-      ["For the whole app, or for the page", "Each theme has colors for Apple, and a paper and ink for the readers."],
-      ["Always easy to read", "Apple takes no theme whose text is too pale for its ground."],
-      ["No program at all", "It is only a list of colors, so there is nothing that runs."],
+      ["For the whole app, and for the page", "Each has colors for Apple, and a paper and an ink for the readers."],
+      ["Always easy to read", "Apple takes no look whose text is too pale for its ground."],
+      ["No program at all", "It is only a list of colors, so nothing in it runs."],
     ],
   },
   {

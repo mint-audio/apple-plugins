@@ -5,6 +5,7 @@ import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { launch } from "../../apple/scripts/browser.mjs";
+import { plugins } from "../src/plugins.mjs";
 import { root } from "../src/site.mjs";
 import { serve } from "./serve.mjs";
 import { signed } from "./signed.mjs";
@@ -72,7 +73,7 @@ try {
 
   const shop = await visit("plugins/", {});
   await shop.getByRole("searchbox").fill("COMICS manga");
-  assert.deepEqual(await shop.locator(".list li:visible h2").allTextContents(), ["Free comics"]);
+  assert.deepEqual(await shop.locator(".list li:visible h2").allTextContents(), [plugins.find(({ id }) => id === "free-comics").name]);
   await shop.getByRole("searchbox").fill("zzz");
   assert.ok(await shop.locator("#none").isVisible());
   say("the shop finds what somebody looks for, and says when there is nothing");

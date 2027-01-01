@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { plugins } from "../src/plugins.mjs";
 
-const does = { "free-books": ["catalog"], "free-audiobooks": ["catalog"], "free-comics": ["catalog"], "book-details": ["details"], dictionary: ["action"], "reading-year": ["page"], "paper-and-ink": ["theme"], "bring-your-shelves": ["import"] };
+const does = { "free-books": ["catalog"], "free-audiobooks": ["catalog"], "free-comics": ["catalog"], "book-details": ["details"], dictionary: ["action"], "reading-year": ["page", "frame"], "paper-and-ink": ["theme"], "bring-your-shelves": ["import"] };
 export function signed(folder, { change = list => list, ids = plugins.map(({ id }) => id) } = {}) {
   const { publicKey, privateKey } = generateKeyPairSync("ed25519");
   const list = { format: 1, name: "Apothecary", description: "Stand-ins", key: publicKey.export({ format: "der", type: "spki" }).subarray(-32).toString("base64"), serial: 1, plugins: ids.map(id => {
