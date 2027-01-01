@@ -7,8 +7,8 @@ import { esc } from "./html.mjs";
 /** Turn this on when Apple's repository is public. Then the site shows how to install it, and links to its guides. */
 export const OPEN = false;
 export const ADDRESS = "https://mint-audio.github.io/apple-plugins/";
-export const APPLE = "https://github.com/mint-audio/apple", DOCS = `${APPLE}/blob/main/docs`, THIS = "https://github.com/mint-audio/apple-plugins";
-export const INSTALL = `git clone ${APPLE}\ncd apple\nscripts/install.sh`;
+export const APPLE = "https://github.com/mint-audio/apple", DOCS = `${APPLE}/tree/main/docs`, THIS = "https://github.com/mint-audio/apple-plugins";
+export const INSTALL = `git clone ${APPLE}\ncd apple\nscripts/deploy.sh https://books.example.org`;
 
 export const root = join(import.meta.dirname, "..");
 const stamp = file => createHash("sha256").update(readFileSync(join(root, file))).digest("hex").slice(0, 8);
@@ -26,9 +26,9 @@ export function page({ up, at, title, about, field, ink = "#fbf4f2", body, gate,
 <link rel="canonical" href="${ADDRESS}${at}"><link rel="icon" href="${up}img/apple.svg"><meta name="theme-color" content="${field}">
 <link rel="preload" href="${up}fonts/literata.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="${up}fonts/figtree.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${up}site.css?${style}"></head>
 <body style="--field:${field};--on-field:${ink}"><a class="skip" href="#main">Skip to the page</a>
-<header><nav class="wrap" aria-label="Main"><a class="logo" href="${up || "./"}"><img src="${up}img/apple.svg" alt="" width="36" height="36">Apple</a>${link(`${up}plugins/`, "Plugins")}${link(`${up}#install`, "Install")}${OPEN ? link(`${DOCS}/README.md`, "Docs", "wide") + link(APPLE, "GitHub", "wide") : ""}</nav></header>
+<header><nav class="wrap" aria-label="Main"><a class="logo" href="${up || "./"}"><img src="${up}img/apple.svg" alt="" width="36" height="36">Apple</a>${link(`${up}plugins/`, "Plugins")}${link(`${up}#install`, "Install")}${OPEN ? link(DOCS, "Docs", "wide") + link(APPLE, "GitHub", "wide") : ""}</nav></header>
 ${body}
-<footer><div class="wrap"><p><b>Apple is part of Apothecary.</b> It has nothing to do with Apple Inc.</p><nav aria-label="More">${link(`${up}plugins/`, "Plugins")}${OPEN ? link(`${DOCS}/README.md`, "Docs") : ""}${link("https://mint-audio.github.io/mint-plugins/", "Mint, for music")}${link(`${up}credits/`, "Credits")}${link(THIS, "This site’s code")}${gate ? link(`${up}developers/`, "For developers") : ""}</nav></div></footer>
+<footer><div class="wrap"><p><b>Apple is part of Apothecary.</b> It has nothing to do with Apple Inc.</p><nav aria-label="More">${link(`${up}plugins/`, "Plugins")}${OPEN ? link(DOCS, "Docs") : ""}${link("https://mint-audio.github.io/mint-plugins/", "Mint, for music")}${link(`${up}credits/`, "Credits")}${link(THIS, "This site’s code")}${gate ? link(`${up}developers/`, "For developers") : ""}</nav></div></footer>
 <script src="${up}site.js?${script}" defer></script>${scripts.map(file => `<script src="${up}${file}?${stamp(file)}" defer></script>`).join("")}</body></html>
 `;
 }

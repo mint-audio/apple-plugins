@@ -13,7 +13,7 @@ export const bytes = count => count < 1e5 ? `${Math.max(1, Math.round(count / 1e
 export const plugin = (p, { gate, list, key }) => {
   const entry = list.plugins.find(({ id }) => id === p.id), newest = entry?.versions[0], packages = Object.entries(newest?.packages ?? {});
   const sizes = packages.map(([, { bytes }]) => bytes), { back, ink } = jacketColors(p.id);
-  const facts = newest ? [["Version", esc(newest.version)], ["Size", bytes(Math.max(...sizes))], ["Runs on", packages.map(([kind]) => esc(runs[kind] ?? kind)).join("; ")], ["Made by", esc(entry.maker || "Apothecary")], ["Price", "Nothing"]] : [["Made by", "Apothecary"], ["Price", "Nothing"]];
+  const facts = newest ? [["Version", esc(newest.version)], ["Size", bytes(Math.max(...sizes))], ["Runs on", packages.map(([kind]) => esc(runs[kind] ?? kind)).join("; ")], ["Made by", "Apothecary"], ["Price", "Nothing"]] : [["Made by", "Apothecary"], ["Price", "Nothing"]];
   const other = plugins[(plugins.indexOf(p) + 1) % plugins.length];
   return page({
     up: "../../", at: `plugins/${p.id}/`, field: back, ink, gate, title: `${p.name}, a plugin for Apple`, about: p.short,
