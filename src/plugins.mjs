@@ -32,12 +32,12 @@ export const plugins = [
     ],
   },
   {
-    id: "book-details", name: "Book details", scene: "details", for: "covers descriptions",
-    short: "Fills in covers, descriptions and series that your files don’t have.",
-    text: "Many files know little more than their title. This looks the rest up and fills the gaps, and leaves alone what you wrote yourself.",
+    id: "book-details", name: "Book details", scene: "details", for: "covers descriptions series genres open library metadata",
+    short: "Fills in covers, descriptions, series and genres that your files don’t have.",
+    text: "Many files know their title and their author, and little more. This looks up the rest in Open Library and fills the gaps.",
     gets: [
-      ["Only when it is sure", "A guess is not used. The entry stays as it was."],
-      ["Yours always wins", "What you correct stays corrected."],
+      ["Only when it is sure", "Title and author have to fit, or the ISBN. Otherwise the gap stays a gap."],
+      ["Yours always wins", "What you wrote yourself stays as you wrote it."],
       ["The file stays as it is", "Apple keeps the details beside it, not in it."],
     ],
   },
