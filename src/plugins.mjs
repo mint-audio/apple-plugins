@@ -1,0 +1,84 @@
+// What the site says about each plugin. Versions, sizes and permissions come from the signed list.
+// `picture` is one of the app's pictures, `scene` one that src/scenes.mjs draws.
+export const plugins = [
+  {
+    id: "free-books", name: "Free books", picture: "discover", for: "books",
+    short: "Classics and more that everybody may copy, ready to read.",
+    text: "Tens of thousands of books are in the public domain. This brings their shelves into Discover, and into the search beside your own.",
+    gets: [
+      ["Shelves to walk along", "New ones, popular ones, and by what they are about."],
+      ["One tap and it is yours", "Apple fetches the book once and keeps it like any other, for everybody in your library."],
+      ["It says where it is from", "With the license, at the very bottom of the book’s page."],
+    ],
+  },
+  {
+    id: "free-audiobooks", name: "Free audiobooks", picture: "listen", for: "audiobooks sound",
+    short: "Books read aloud by volunteers, chapter by chapter.",
+    text: "Volunteers have read thousands of books and given the recordings to everybody. Find one, and it plays with chapters, speed and a sleep timer.",
+    gets: [
+      ["With every chapter", "In order and with its name, so you find your way back."],
+      ["Next to the text", "If you have the book as text too, both become one entry."],
+      ["Whoever reads is named", "So you can look for more by a voice you like."],
+    ],
+  },
+  {
+    id: "free-comics", name: "Free comics", picture: "manga", for: "comics manga",
+    short: "Comics that are free to share, from the old days and from today.",
+    text: "Some artists let everybody copy their comics, and the oldest ones belong to all of us by now. Here they are, page by page.",
+    gets: [
+      ["Made for the reader", "Single pages, double pages or one long strip, just like your own."],
+      ["Series in order", "With the next one waiting at the end."],
+      ["Credit where it is due", "Each says who drew it, and under which license."],
+    ],
+  },
+  {
+    id: "book-details", name: "Book details", scene: "details", for: "covers descriptions",
+    short: "Fills in covers, descriptions and series that your files don’t have.",
+    text: "Many files know little more than their title. This looks the rest up and fills the gaps, and leaves alone what you wrote yourself.",
+    gets: [
+      ["Only when it is sure", "A guess is not used. The entry stays as it was."],
+      ["Yours always wins", "What you correct stays corrected."],
+      ["The file stays as it is", "Apple keeps the details beside it, not in it."],
+    ],
+  },
+  {
+    id: "dictionary", name: "Dictionary", scene: "dictionary", for: "words language look up",
+    short: "Select a word while you read, and see what it means.",
+    text: "Old books are full of words nobody uses any more. Select one, choose “Look up”, and go on reading.",
+    gets: [
+      ["Right on the page", "The meaning opens over the text. You don’t lose your place."],
+      ["On every device", "It sits in the menu of selected text, on a phone as on a computer."],
+      ["It sees only what you select", "The word goes to the dictionary, and nothing else of the book."],
+    ],
+  },
+  {
+    id: "reading-year", name: "Your reading year", scene: "year", for: "statistics calendar",
+    short: "Every day you read, and every book you finished, on one page.",
+    text: "A page of your own that fills up as you read: the days, the books you finished, and how long you were at it.",
+    gets: [
+      ["A card on Home", "With the year so far. It opens the whole page."],
+      ["For your eyes only", "Everybody sees their own year and no one else’s."],
+      ["It stays at home", "All of it is counted on your server."],
+    ],
+  },
+  {
+    id: "paper-and-ink", name: "Paper and ink", scene: "papers", for: "themes colors night",
+    short: "More papers for the readers, and more colors for Apple.",
+    text: "Some like it warm, some like it dark, and some want it as plain as a typewritten page. Everybody picks their own.",
+    gets: [
+      ["For the whole app, or for the page", "Each theme has colors for Apple, and a paper and ink for the readers."],
+      ["Always easy to read", "Apple takes no theme whose text is too pale for its ground."],
+      ["No program at all", "It is only a list of colors, so there is nothing that runs."],
+    ],
+  },
+  {
+    id: "bring-your-shelves", name: "Bring your shelves", scene: "shelves", for: "import move lists",
+    short: "Moves your shelves and ratings over from where they are now.",
+    text: "You may have kept a list of your books somewhere else for years. Bring the file it gives you, and your shelves are here.",
+    gets: [
+      ["Want to read, reading, finished", "With your ratings and the days you finished them."],
+      ["It tells you what is missing", "Books you don’t have here are listed by name, so nothing gets lost quietly."],
+      ["Nothing goes back", "It reads the file and changes nothing at the other end."],
+    ],
+  },
+];
