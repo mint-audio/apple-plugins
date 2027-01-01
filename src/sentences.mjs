@@ -23,7 +23,7 @@ export function sentences(plugin) {
   const places = [...new Set((plugin.actions ?? []).flatMap(action => action.on))];
   return [
     ...known(does, plugin.does.filter(word => !["action", "link"].includes(word))),
-    ...(plugin.does.includes("action") ? [`Adds entries to the menu of ${places.length ? list(known(on, places)) : "books, or of selected text"}.`] : []),
+    ...(plugin.does.includes("action") ? (places.length ? known(on, places) : ["books, or of selected text"]).map(place => `Adds entries to the menu of ${place}.`) : []),
     ...known(knows, plugin.knows), ...known(may, plugin.may),
     ...(plugin.link?.hears?.length ? [`Hears what happens in Apple: ${list(plugin.link.hears)}.`] : []),
     ...(plugin.link?.acts?.length ? [`Does things in Apple: ${list(plugin.link.acts)}.`] : []),

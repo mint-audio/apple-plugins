@@ -1,4 +1,4 @@
-// Builds the site and puts the signed plugins beside it, all into dist/: `node build.mjs SIGNED_FOLDER [OUT]`.
+// Builds the site and puts the signed plugins beside it, all into dist/: `node build.mjs SIGNED_FOLDER [OUT [DEVELOPERS_JSON]]`.
 // It needs only Node.js 22. Nothing on the site loads from anywhere else, and it counts nobody.
 import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { createHash, createPublicKey, verify } from "node:crypto";
@@ -11,7 +11,7 @@ import { shop } from "./src/pages/shop.mjs";
 import { plugin } from "./src/pages/plugin.mjs";
 import { credits, developers, lost } from "./src/pages/rest.mjs";
 
-const LIST = "apple-source.json", [signed, to] = process.argv.slice(2), out = to ? resolve(to) : join(root, "dist");
+const LIST = "apple-source.json", [signed, to, locked] = process.argv.slice(2), out = to ? resolve(to) : join(root, "dist");
 if (!signed) throw new Error("Say where the signed plugins are: node build.mjs FOLDER");
 if (root.startsWith(out)) throw new Error("The site can't be built over its own sources");
 const sha = data => createHash("sha256").update(data).digest("hex");
@@ -25,7 +25,7 @@ if (!verify(null, bytes, createPublicKey({ key: der, format: "der", type: "spki"
 const key = sha(raw).slice(0, 32).match(/.{4}/g).join(" ");
 
 // The page for developers is only there while there is something locked to show: see gate.mjs.
-const gate = await readFile(join(root, "developers.json"), "utf8").then(JSON.parse, error => { if (error.code === "ENOENT") return null; throw error; });
+const gate = await readFile(locked ?? join(root, "developers.json"), "utf8").then(JSON.parse, error => { if (error.code === "ENOENT") return null; throw error; });
 
 await rm(out, { recursive: true, force: true });
 const write = async (at, data) => { const file = join(out, at); await mkdir(dirname(file), { recursive: true }); await writeFile(file, data); };

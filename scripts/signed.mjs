@@ -1,4 +1,4 @@
-// Makes a signed folder with stand-ins for all plugins, as `apple source build` would: `node test/signed.mjs FOLDER`.
+// Makes a signed folder with stand-ins for all plugins, as `apple source build` would: `node scripts/signed.mjs FOLDER`.
 // For looking at the site, and for its tests. What is in the packages is not a plugin.
 import { createHash, generateKeyPairSync, randomBytes, sign } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
