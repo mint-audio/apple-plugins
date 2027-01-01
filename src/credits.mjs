@@ -6,5 +6,10 @@ export const credits = [
   { what: "The recording", parts: [["46 seconds of chapter 5, read by Mark F. Smith for ", { text: "LibriVox", href: "https://librivox.org/frankenstein-or-the-modern-prometheus-version-5-by-mary-wollstonecraft-shelley/" }, ", who gave it to the ", DOMAIN, "."]] },
   { what: "The manga", parts: ["The Crow and the Apple was drawn for this site. What the crow reads is the first sentence of Moby-Dick by Herman Melville, 1851."] },
   { what: "The covers", parts: ["Frankenstein, Twenty Thousand Leagues Under the Sea, Little Nemo in Slumberland, The Strand Magazine and the plugins were all drawn for this site. None is the cover of a real edition."] },
+  { what: "The pictures of the app", parts: [
+    ["They show a library with books from Project Gutenberg and recordings from LibriVox, all in the ", DOMAIN, "."],
+    ["Pepper&Carrot by David Revoy, ", { text: "peppercarrot.com", href: "https://www.peppercarrot.com" }, ", under ", { text: "CC BY 4.0", href: "https://creativecommons.org/licenses/by/4.0/" }, "."],
+    ["Give My Regards to Black Jack by Shuho Sato, ", { text: "Manga on Web", href: "https://mangaonweb.com" }, ", who lets everybody use it freely."],
+  ] },
   { what: "The fonts", parts: [["Literata by the Literata Project Authors, under the ", FONT, "."], ["Figtree by the Figtree Project Authors, under the ", FONT, "."]] },
 ];
