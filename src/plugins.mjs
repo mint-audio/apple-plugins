@@ -42,13 +42,13 @@ export const plugins = [
     ],
   },
   {
-    id: "dictionary", name: "Dictionary", scene: "dictionary", for: "words language look up",
+    id: "dictionary", name: "Dictionary", scene: "dictionary", for: "words language look up wiktionary meaning",
     short: "Select a word while you read, and see what it means.",
-    text: "Old books are full of words nobody uses any more. Select one, choose “Look up”, and go on reading.",
+    text: "Old books are full of words that nobody uses any more. Select one, choose “Look up”, and go on reading.",
     gets: [
-      ["Right on the page", "The meaning opens over the text. You don’t lose your place."],
-      ["On every device", "It sits in the menu of selected text, on a phone as on a computer."],
-      ["It sees only what you select", "The word goes to the dictionary, and nothing else of the book."],
+      ["Words of very many languages", "Wiktionary knows them. Its explanations are in English."],
+      ["It finds the word behind the word", "For “houses” you also see what a house is."],
+      ["It sees only what you select", "The word goes to Wiktionary, and nothing else of the book."],
     ],
   },
   {
@@ -72,13 +72,13 @@ export const plugins = [
     ],
   },
   {
-    id: "bring-your-shelves", name: "Bring your shelves", scene: "shelves", for: "import move lists",
-    short: "Moves your shelves and ratings over from where they are now.",
-    text: "You may have kept a list of your books somewhere else for years. Bring the file it gives you, and your shelves are here.",
+    id: "bring-your-shelves", name: "Bring your shelves", scene: "shelves", for: "import move lists goodreads storygraph csv",
+    short: "Moves your shelves, ratings and reviews here from Goodreads or StoryGraph.",
+    text: "You may have kept a list of your books there for years. Both let you take it along as a file. Give it to Apple, and your shelves are here.",
     gets: [
-      ["Want to read, reading, finished", "With your ratings and the days you finished them."],
-      ["It tells you what is missing", "Books you don’t have here are listed by name, so nothing gets lost quietly."],
-      ["Nothing goes back", "It reads the file and changes nothing at the other end."],
+      ["More than three shelves", "Want to read, reading and finished, with ratings, reviews and dates. Shelves and tags of your own become collections."],
+      ["It tells you what is missing", "Books that aren’t in your library are listed by name."],
+      ["Nothing goes back", "It reads the file, and changes nothing at the other end."],
     ],
   },
 ];
