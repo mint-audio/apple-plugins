@@ -4,7 +4,7 @@ export const plugins = [
   {
     id: "free-books", name: "Free books", picture: "discover", for: "books",
     short: "More than 70,000 books that belong to everybody.",
-    text: "The whole of Project Gutenberg, and the newest books of Standard Ebooks, on shelves in Discover and in the search beside your own.",
+    text: "The whole of Project Gutenberg, on shelves in Discover and in the search beside your own. It also shows what is new at Standard Ebooks, and leads you there.",
     gets: [
       ["Shelves to walk along", "Classics, crime, adventure, poetry, books for children, and what is new."],
       ["In the languages you read", "English at first. Set others, or all of them."],
