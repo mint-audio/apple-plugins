@@ -74,7 +74,7 @@ export const plugins = [
   {
     id: "bring-your-shelves", name: "Bring your shelves", scene: "shelves", for: "import move lists goodreads storygraph csv",
     short: "Moves your shelves, ratings and reviews here from Goodreads or StoryGraph.",
-    text: "You may have kept a list of your books there for years. Both let you take it along as a file. Give it to Apple, and your shelves are here.",
+    text: "You may have kept a list of your books on Goodreads or StoryGraph for years. Both let you take it along as a file. Give it to Apple, and your shelves are here.",
     gets: [
       ["More than three shelves", "Want to read, reading and finished, with ratings, reviews and dates. Shelves and tags of your own become collections."],
       ["It tells you what is missing", "Books that aren’t in your library are listed by name."],
