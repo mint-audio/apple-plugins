@@ -1,0 +1,275 @@
+{
+  "format": 1,
+  "name": "Apple",
+  "description": "Plugins made by the people who make Apple.",
+  "key": "oOpP1pyHidoDGpmZeW4Ge1y6SLkF3sKTzVWQvQoJgTk=",
+  "serial": 1798788088,
+  "plugins": [
+    {
+      "id": "book-details",
+      "name": "Book details",
+      "description": "Fills in covers, descriptions, series and genres that your files don't have, from Open Library. What it isn't sure of it leaves out, and what you wrote yourself always stays.",
+      "maker": "Apple",
+      "icon": "book-details/icon.svg",
+      "does": [
+        "details"
+      ],
+      "hosts": [
+        "openlibrary.org",
+        "covers.openlibrary.org"
+      ],
+      "says": [
+        "Describes and covers the books that are here. It gets their titles, authors and numbers for that.",
+        "Connects to openlibrary.org and covers.openlibrary.org."
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-x86_64": {
+              "file": "book-details/book-details-1.0.0-linux-x86_64.appleplugin",
+              "bytes": 1222981,
+              "sha256": "5fbacb2332a22de49689613e75ee584c97003989fb39c6c0249429d664d5f395"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bring-your-shelves",
+      "name": "Bring your shelves",
+      "description": "Moves your shelves, ratings and reviews here from Goodreads or StoryGraph. It reads the file that they give you, and changes nothing there.",
+      "maker": "Apple",
+      "icon": "bring-your-shelves/icon.svg",
+      "does": [
+        "import"
+      ],
+      "says": [
+        "Brings your shelves and lists from elsewhere, out of what you give it.",
+        "Names no address on the internet that it connects to."
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-x86_64": {
+              "file": "bring-your-shelves/bring-your-shelves-1.0.0-linux-x86_64.appleplugin",
+              "bytes": 335287,
+              "sha256": "619eab49cefd5ffc35272117828a83311b696e600e90e49716fc0277e490166b"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "dictionary",
+      "name": "Dictionary",
+      "description": "Select a word while you read, and see what it means. The explanations are in English and come from Wiktionary, which knows words of very many languages.",
+      "maker": "Apple",
+      "icon": "dictionary/icon.svg",
+      "does": [
+        "action"
+      ],
+      "on": [
+        "selection"
+      ],
+      "hosts": [
+        "en.wiktionary.org"
+      ],
+      "says": [
+        "Adds entries to the menu of selected text, and then sees that text.",
+        "Connects to en.wiktionary.org."
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-x86_64": {
+              "file": "dictionary/dictionary-1.0.0-linux-x86_64.appleplugin",
+              "bytes": 1115319,
+              "sha256": "2b68ce352e343905f4e8810ca4295c4c47174462127f9fb54d8c9831188018ca"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "free-audiobooks",
+      "name": "Free audiobooks",
+      "description": "More than 20,000 audiobooks that belong to everybody, read by the volunteers of LibriVox, with the name of each chapter.",
+      "maker": "Apple",
+      "icon": "free-audiobooks/icon.svg",
+      "does": [
+        "catalog"
+      ],
+      "hosts": [
+        "archive.org",
+        "librivox.org"
+      ],
+      "says": [
+        "Brings books from elsewhere into Discover and into the search.",
+        "Connects to archive.org and librivox.org."
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.1",
+          "packages": {
+            "linux-x86_64": {
+              "file": "free-audiobooks/free-audiobooks-1.0.1-linux-x86_64.appleplugin",
+              "bytes": 1223461,
+              "sha256": "d09cf7e010f3a8bd2f615769878bd24ee8b794dfddb34ad96e7921a4a9d62b75"
+            }
+          }
+        },
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-x86_64": {
+              "file": "free-audiobooks/free-audiobooks-1.0.0-linux-x86_64.appleplugin",
+              "bytes": 1223205,
+              "sha256": "841aeb633b48dc253645e9d8c2f6ef5f38fd4c92e889e7344a09df7fd37389ff"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "free-books",
+      "name": "Free books",
+      "description": "More than 70,000 books that belong to everybody: the whole of Project Gutenberg. It also shows what is new at Standard Ebooks and leads to their pages. Each keeps its source and license.",
+      "maker": "Apple",
+      "icon": "free-books/icon.svg",
+      "does": [
+        "catalog"
+      ],
+      "hosts": [
+        "gutenberg.pglaf.org",
+        "www.gutenberg.org",
+        "standardebooks.org"
+      ],
+      "says": [
+        "Brings books from elsewhere into Discover and into the search.",
+        "Connects to gutenberg.pglaf.org, www.gutenberg.org and standardebooks.org."
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.1",
+          "packages": {
+            "linux-x86_64": {
+              "file": "free-books/free-books-1.0.1-linux-x86_64.appleplugin",
+              "bytes": 1274782,
+              "sha256": "ab7562f64b2eb3ca23ca73cd1730ad144e1ce989bf59a68e54f2906cc2da513c"
+            }
+          }
+        },
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-x86_64": {
+              "file": "free-books/free-books-1.0.0-linux-x86_64.appleplugin",
+              "bytes": 1275404,
+              "sha256": "3ab5ada1de483bf2dc1b7ce31247f248c4edf1f7e82a2b6bf0e8612b36adc910"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "free-comics",
+      "name": "Free comics and manga",
+      "description": "Comics that may be read and passed on by everybody: Pepper&Carrot, the manga Give My Regards to Black Jack, Little Nemo, and Hokusai's sketches. Each comes from where its makers or keepers offer it, with its license.",
+      "maker": "Apple",
+      "icon": "free-comics/icon.svg",
+      "does": [
+        "catalog"
+      ],
+      "hosts": [
+        "www.peppercarrot.com",
+        "densho810.com",
+        "commons.wikimedia.org",
+        "upload.wikimedia.org"
+      ],
+      "says": [
+        "Brings books from elsewhere into Discover and into the search.",
+        "Connects to www.peppercarrot.com, densho810.com, commons.wikimedia.org and upload.wikimedia.org."
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-x86_64": {
+              "file": "free-comics/free-comics-1.0.0-linux-x86_64.appleplugin",
+              "bytes": 1235027,
+              "sha256": "80265550ad2a8da414f379662c21694461f6b0a33d4837d0d6f6239d3fc3e77f"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "paper-and-ink",
+      "name": "Paper and ink",
+      "description": "Six more looks for Apple, each with a paper and an ink for the readers: three by day and three by night. It is only a list of colors, and nothing in it runs.",
+      "maker": "Apple",
+      "icon": "paper-and-ink/icon.svg",
+      "does": [
+        "theme"
+      ],
+      "says": [
+        "Adds colors and faces for Apple and its readers."
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "any": {
+              "file": "paper-and-ink/paper-and-ink-1.0.0-any.appleplugin",
+              "bytes": 1439,
+              "sha256": "72be64378b0753f6655819a2b4c5474b077d4f8d949481da27253b545c2d9cd7"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "reading-year",
+      "name": "Your reading year",
+      "description": "A page that fills up as you read: your days, your hours, and every book you finished as a spine on a shelf. Everybody sees only their own, and it is counted on your server.",
+      "maker": "Apple",
+      "icon": "reading-year/icon.svg",
+      "does": [
+        "page",
+        "frame"
+      ],
+      "knows": [
+        "library"
+      ],
+      "says": [
+        "Adds pages to Apple. It learns who opens one.",
+        "Adds pages that it draws itself, in a sealed frame without a network. It learns who opens one.",
+        "Sees which books you have read and are reading, and on which days you read.",
+        "Names no address on the internet that it connects to."
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-x86_64": {
+              "file": "reading-year/reading-year-1.0.0-linux-x86_64.appleplugin",
+              "bytes": 334036,
+              "sha256": "7962cb428918b9fb535a1640a3a7892e7a24ba53e5a7b66cc6b99f0ea41f95dc"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

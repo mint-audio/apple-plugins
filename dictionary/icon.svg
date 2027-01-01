@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Dictionary">
+  <rect width="64" height="64" rx="14" fill="#2e6b4f"/>
+  <rect x="13" y="10" width="38" height="44" rx="4" fill="#f5eedd"/>
+  <path d="M23 34l6-16 6 16M25.5 28.500h7" stroke="#2e6b4f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M20 41h24M20 47h16" stroke="#b9a98a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M46 20v0M46 27v0M46 34v0" stroke="#d9743a" stroke-width="4" stroke-linecap="round"/>
+</svg>

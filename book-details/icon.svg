@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Book details">
+  <rect width="64" height="64" rx="14" fill="#41508f"/>
+  <path d="M14 15a4 4 0 0 1 4-4h21v37H18a4 4 0 0 0-4 4z" fill="#f4ecd9"/>
+  <path d="M14 52a4 4 0 0 1 4-4h21v6H18a3 3 0 0 1-4-2z" fill="#c9bd9f"/>
+  <path d="M21 20h11M21 27h7" stroke="#41508f" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="41" cy="36" r="9" fill="#8fd0e8" stroke="#1d2547" stroke-width="3.5"/>
+  <path d="M48 43l7 7" stroke="#1d2547" stroke-width="5" stroke-linecap="round"/>
+</svg>

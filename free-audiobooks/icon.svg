@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Free audiobooks">
+  <rect width="64" height="64" rx="14" fill="#1f5c6e"/>
+  <path d="M14 38v-4a18 18 0 0 1 36 0v4" stroke="#f3e6c8" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <rect x="10" y="35" width="11" height="17" rx="5" fill="#f2b84b"/>
+  <rect x="43" y="35" width="11" height="17" rx="5" fill="#f2b84b"/>
+  <path d="M28 39v8M32 35v16M36 40v6" stroke="#f3e6c8" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
